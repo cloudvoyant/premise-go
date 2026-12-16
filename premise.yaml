@@ -1,10 +1,8 @@
 workspace:
   name: premise-go
   kind: template-registry
-  schema-version: '0.2'
+  schema-version: "0.3"
   package_managers: [go]
-  providers: {ci: github, tools: mise, tasks: mise, infra: none, versioning: svu}
-  projects: []
 template_registry:
   workspace_files: [.gitignore]
   workspace_init_files: [.editorconfig, .golangci.yml]
