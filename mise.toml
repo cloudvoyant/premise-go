@@ -1,7 +1,7 @@
 monorepo_root = true
 
 [env]
-PREMISE_BIN = { value = "{{ env.PREMISE_BIN | default(value=tools['go:github.com/cloudvoyant/premise'].path ~ '/bin/premise') }}", tools = true }
+PREMISE_BIN = { value = "{{ env.PREMISE_BIN | default(value=tools['go:github.com/cloudvoyant/premise/apps/premise'].path ~ '/bin/premise') }}", tools = true }
 
 [monorepo]
 config_roots = ["templates/premise-*", "apps/*", "libs/*"]
@@ -9,7 +9,7 @@ config_roots = ["templates/premise-*", "apps/*", "libs/*"]
 [tools]
 go = "1.25.14"
 golangci-lint = "2.15.0"
-"go:github.com/cloudvoyant/premise" = "v0.6.0"
+"go:github.com/cloudvoyant/premise/apps/premise" = "v0.11.1"
 actionlint = "1.7.12"
 
 [tasks.template-test]

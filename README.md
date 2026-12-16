@@ -19,7 +19,7 @@ Shared files live at the repository root, as they do in the Bun and Cargo regist
 
 ## Requirements
 
-- Premise `v0.6.0` or later on `PATH` as `pm`.
+- Premise `v0.11.1` or later on `PATH` as `pm`.
 - [Mise](https://mise.jdx.dev/) to install the declared toolchains.
 - Network access to download Go dependencies and the optional Pulumi SDK tools.
 
@@ -41,7 +41,7 @@ Libraries ask whether to run publication tasks. `package.public: false` skips th
 
 ## Development
 
-The registry pins the released Premise CLI `v0.6.0` through Mise. CI uses the maintained `cloudvoyant/premise@v0` action tag. See the [development guide](docs/development-guide.md) for installation, validation, workspace rules, and publication.
+The registry pins the released Premise CLI `v0.11.1` through Mise. CI uses the maintained `cloudvoyant/premise@v0` action tag. See the [development guide](docs/development-guide.md) for installation, validation, workspace rules, and publication.
 
 ```bash
 mise install

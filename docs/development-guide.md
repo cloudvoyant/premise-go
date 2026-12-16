@@ -6,7 +6,7 @@
 - [Mise](https://mise.jdx.dev/) installs Go and runs the declared tasks.
 - Network access supplies Go dependencies and the optional Pulumi SDK tools.
 
-The root Mise configuration pins Premise `v0.6.0`. Each template declares the tools needed after generation. You do not need to build the companion core branch.
+The root Mise configuration pins Premise `v0.11.1`. Each template declares the tools needed after generation. You do not need to build the companion core branch.
 
 ## Getting Started
 
